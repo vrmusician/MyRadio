@@ -12,3 +12,6 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/WKQXFM.mp3
 #EXTINF:-1,Fleet EDM
 #EXTGRP:EDM
 http://fleetradionetwork.com:8001/stream?type=http&nocache=113
+#EXTINF:-1,95 The Drive
+#EXTGRP:Alternative
+https://stream.aiir.com/ofntr3d2tcruv
