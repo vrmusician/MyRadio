@@ -1,29 +1,30 @@
 #EXTM3U
 #PLAYLIST:My Favorites
 #EXTINF:-1,RMC Acoustic
-#EXTGRP:Acoustic
+#EXTGRP:🎸
 https://icy.unitedradio.it/rmcweb016
-#EXTINF:-1,Spoon Radio Acoustic
-#EXTGRP:Acoustic
+#EXTINF:-1,OUI Acoustic
+#EXTGRP:🎸
+http://ouifmacoustic.ice.infomaniak.ch/ouifmacoustic.mp3
+#EXTINF:-1,Spoon Acoustic
+#EXTGRP:🎸
 https://spoonradioacousticrock.ice.infomaniak.ch/spoon-acousticrock-hd.aac
 #EXTINF:-1,Spoon Rock
-#EXTGRP:Alternative
+#EXTGRP:🎸
 https://spoonradio.ice.infomaniak.ch/spoonradio-hd.mp3
-#EXTINF:-1,Q101 (Alternative)
-#EXTGRP:Alternative
+#EXTINF:-1,Q101 Rock
+#EXTGRP:🎸
 http://playerservices.streamtheworld.com/api/livestream-redirect/WKQXFM.mp3
-#EXTINF:-1,95 The Drive (Alternative)
-#EXTGRP:Alternative
-https://stream.aiir.com/ofntr3d2tcruv
-#EXTINF:-1,Dance XXL (EDM)
-#EXTGRP:EDM
+#EXTINF:-1,Dance XXL
+#EXTGRP:🎛️
 https://stream.antenne.de/dance-xxl/stream/mp3
-#EXTINF:-1,Beat Blender (EDM)
-#EXTGRP:EDM
-https://ice1.somafm.com/beatblender-128-mp3
-#EXTINF:-1,Heart Dance (EDM)
-#EXTGRP:EDM
+#EXTINF:-1,Heart Dance
+#EXTGRP:🎛️
 https://icecast.thisisdax.com/HeartDance
-#EXTINF:-1,The Trip (EDM)
-#EXTGRP:EDM
+#EXTINF:-1,The Trip
+#EXTGRP:🎛️
 https://ice1.somafm.com/thetrip-128-mp3
+#EXTINF:-1,Beat Blender
+#EXTGRP:🎛️
+https://ice1.somafm.com/beatblender-128-mp3
+
