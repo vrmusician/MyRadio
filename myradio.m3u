@@ -3,12 +3,15 @@
 #EXTINF:-1,RMC Acoustic
 #EXTGRP:🎸
 https://icy.unitedradio.it/rmcweb016
-#EXTINF:-1,OUI Acoustic
-#EXTGRP:🎸
-http://ouifmacoustic.ice.infomaniak.ch/ouifmacoustic.mp3
 #EXTINF:-1,Spoon Acoustic
 #EXTGRP:🎸
 https://spoonradioacousticrock.ice.infomaniak.ch/spoon-acousticrock-hd.aac
+#EXTINF:-1,OUI Acoustic
+#EXTGRP:🎸
+http://ouifmacoustic.ice.infomaniak.ch/ouifmacoustic.mp3
+#EXTINF:-1,Lounge FM
+#EXTGRP:🎸
+https://cast.mediaonline.net.ua/acoustic320
 #EXTINF:-1,Spoon Rock
 #EXTGRP:🎸
 https://spoonradio.ice.infomaniak.ch/spoonradio-hd.mp3
