@@ -6,34 +6,12 @@ https://icy.unitedradio.it/rmcweb016
 #EXTINF:-1,Spoon Acoustic
 #EXTGRP:🎸
 https://spoonradioacousticrock.ice.infomaniak.ch/spoon-acousticrock-hd.aac
-#EXTINF:-1,OUI Acoustic
-#EXTGRP:🎸
-http://ouifmacoustic.ice.infomaniak.ch/ouifmacoustic.mp3
-#EXTINF:-1,Lounge FM
-#EXTGRP:🎸
-https://cast.mediaonline.net.ua/acoustic320
+#EXTINF:-1,Cool Radio
+#EXTGRP:Pop
+https://mediagw.e-tiger.net/stream/zc12
 #EXTINF:-1,Spoon Rock
-#EXTGRP:🎸
+#EXTGRP:Rock
 https://spoonradio.ice.infomaniak.ch/spoonradio-hd.mp3
-#EXTINF:-1,Q101 Rock
-#EXTGRP:🎸
-http://playerservices.streamtheworld.com/api/livestream-redirect/WKQXFM.mp3
-#EXTINF:-1,Breakz Top 100
-#EXTGRP:⚝
-https://rautemusik.stream17.radiohost.de/breakz
-#EXTINF:-1,AB Top 100
-#EXTGRP:⚝
-http://mp3.antenne.de/antenne
-#EXTINF:-1,Dance XXL
-#EXTGRP:🎛️
-https://stream.antenne.de/dance-xxl/stream/mp3
-#EXTINF:-1,Heart Dance
-#EXTGRP:🎛️
-https://icecast.thisisdax.com/HeartDance
-#EXTINF:-1,The Trip
-#EXTGRP:🎛️
-https://ice1.somafm.com/thetrip-128-mp3
-#EXTINF:-1,Beat Blender
-#EXTGRP:🎛️
-https://ice1.somafm.com/beatblender-128-mp3
-
+#EXTINF:-1,On 90'S
+#EXTGRP:90's
+https://0n-90s.radionetz.de/0n-90s.mp3
