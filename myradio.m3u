@@ -1,13 +1,13 @@
 #EXTM3U
 #PLAYLIST:My Favorites
 #EXTINF:-1,RMC Acoustic
-#EXTGRP:🎸
+#EXTGRP:🎸Acoustic
 https://icy.unitedradio.it/rmcweb016
 #EXTINF:-1,Spoon Acoustic
-#EXTGRP:🎸
+#EXTGRP:🎸Acoustic
 https://spoonradioacousticrock.ice.infomaniak.ch/spoon-acousticrock-hd.aac
 #EXTINF:-1,Cool Radio
-#EXTGRP:Pop
+#EXTGRP:Acoustic
 https://mediagw.e-tiger.net/stream/zc12
 #EXTINF:-1,Spoon Rock
 #EXTGRP:Rock
@@ -15,6 +15,12 @@ https://spoonradio.ice.infomaniak.ch/spoonradio-hd.mp3
 #EXTINF:-1,Shout Drive
 #EXTGRP:Dance
 http://geostream.cdn.shoutdrive.com:80/sd-aac-hi
+#EXTINF:-1,Dance Wave
+#EXTGRP:Dance
+https://dancewave.online/dance.mp3 
+#EXTINF:-1,Pulse HD 
+#EXTGRP:Dance
+https://icecast.pulsradio.com/pulshd.mp3
 #EXTINF:-1,On 90'S
 #EXTGRP:90's
 https://0n-90s.radionetz.de/0n-90s.mp3
