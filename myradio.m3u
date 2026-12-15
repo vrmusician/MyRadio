@@ -12,6 +12,9 @@ https://mediagw.e-tiger.net/stream/zc12
 #EXTINF:-1,Spoon Rock
 #EXTGRP:Rock
 https://spoonradio.ice.infomaniak.ch/spoonradio-hd.mp3
+#EXTINF:-1,Keco 70's Rock
+#EXTGRP:70's Rock
+http://jfm1.hostingradio.ru:14536/rock70.mp3
 #EXTINF:-1,Shout Drive
 #EXTGRP:Dance
 http://geostream.cdn.shoutdrive.com:80/sd-aac-hi
@@ -24,3 +27,6 @@ https://icecast.pulsradio.com/pulshd.mp3
 #EXTINF:-1,On 90'S
 #EXTGRP:90's
 https://0n-90s.radionetz.de/0n-90s.mp3
+#EXTINF:-1,Breakz FM
+#EXTGRP:Top 100 Dance
+https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts
