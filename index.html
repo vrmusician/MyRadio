@@ -27,6 +27,13 @@ button:focus-visible{outline:2px solid #ff59dc;outline-offset:2px}
 /* Keep long station names on one line and shrink them before truncating. */
 #trackName,.station-copy b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 #trackName{display:block;width:100%}.station-copy{min-width:0}.station-copy b{max-width:100%}
+
+/* Circular neon transport controls at every viewport size. */
+.controls #playBtn{box-sizing:border-box!important;width:68px!important;height:68px!important;min-width:68px!important;min-height:68px!important;aspect-ratio:1/1;border:2px solid #54f5ff!important;border-radius:50%!important;padding:0!important;flex:0 0 68px!important;background:#0c2631;color:#9afaff;box-shadow:0 0 7px #38eaff,0 0 19px #26dbff77,inset 0 0 12px #24dfff33}
+.controls #prevBtn,.controls #nextBtn{box-sizing:border-box!important;width:52px!important;height:52px!important;min-width:52px!important;min-height:52px!important;aspect-ratio:1/1;border:1.5px solid #e66bff!important;border-radius:50%!important;padding:0!important;flex:0 0 52px!important;display:grid;place-items:center;color:#f2a5ff;background:#21112c;box-shadow:0 0 6px #e66bff,0 0 15px #ca4cff66,inset 0 0 9px #d74dff33}
+.controls #playBtn:hover:not(:disabled){border-color:#d6ffff!important;box-shadow:0 0 10px #54f5ff,0 0 24px #26dbffcc,inset 0 0 14px #24dfff55}
+.controls #prevBtn:hover:not(:disabled),.controls #nextBtn:hover:not(:disabled){border-color:#ffe2ff!important;box-shadow:0 0 10px #e66bff,0 0 20px #ca4fffa3,inset 0 0 12px #d74dff66}
+@media(max-width:740px){.controls{grid-template-columns:52px 68px 52px!important;gap:13px!important}}
 </style></head>
 <body><canvas id="visualizer" aria-hidden="true"></canvas><div id="ambience" aria-hidden="true"></div><main class="app">
 <header class="top"><div class="brand">VRadio</div><div class="topright"><label for="textSize" class="size-label">Text size</label><select id="textSize" class="field size-select" aria-label="Text size"><option value="1">Standard</option><option value="1.12">Large</option><option value="1.25">Larger</option><option value="1.4">Largest</option></select><label for="visualMode" class="size-label">Background</label><select id="visualMode" class="field size-select" aria-label="Background visualizer"><option value="wave">Sine wave</option><option value="spectrum">Spectrum bars</option><option value="aurora">Aurora glow</option><option value="off">Off</option></select></div></header>
